@@ -1,0 +1,47 @@
+QUESTION 3 – SAMPLE INPUT/OUTPUT TESTS
+
+TEST CASE 1: Missing Values
+
+Input:
+6
+A 10
+A NA
+A 30
+B 40
+B NA
+B 60
+
+Output:
+Missing Values Filled: 2
+Category A: 20.00
+Category B: 50.00
+
+TEST CASE 2: No Missing Values
+
+Input:
+4
+A 10
+A 20
+B 30
+B 50
+
+Output:
+Missing Values Filled: 0
+Category A: 15.00
+Category B: 40.00
+
+TEST CASE 3: Multiple Categories
+
+Input:
+5
+C 20
+C NA
+A 10
+A 30
+B 50
+
+Output:
+Missing Values Filled: 1
+Category A: 20.00
+Category B: 50.00
+Category C: 20.00
